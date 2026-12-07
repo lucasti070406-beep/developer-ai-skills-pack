@@ -1,0 +1,2 @@
+# As ferramentas usam a biblioteca padrão do Python 3.10+.
+# pytest é opcional; instale apenas se for necessário para o seu projeto.
